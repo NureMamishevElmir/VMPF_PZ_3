@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <!-- Правила резервного копіювання (Android 12+). Порожні за замовчуванням. -->
+    <cloud-backup />
+</data-extraction-rules>
