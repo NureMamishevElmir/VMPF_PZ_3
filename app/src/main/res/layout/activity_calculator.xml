@@ -25,7 +25,7 @@
             android:id="@+id/editFirst"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:autofillHints="false"
+            android:importantForAutofill="no"
             android:hint="@string/hint_first_number"
             android:inputType="numberDecimal|numberSigned" />
 
@@ -35,7 +35,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:autofillHints="false"
+            android:importantForAutofill="no"
             android:hint="@string/hint_second_number"
             android:inputType="numberDecimal|numberSigned" />
 
@@ -44,7 +44,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:orientation="horizontal">
+            android:orientation="horizontal"
+            tools:ignore="ButtonStyle">
 
             <Button
                 android:id="@+id/buttonAdd"
